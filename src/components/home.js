@@ -5,7 +5,7 @@ function Home(){
     return(
         <React.Fragment>
             <div className="flex-container">
-                <img className="home-img" height={400} width={300} src="/IMAGES/catstare.jpg" alt="cat staring" />
+                <img className="home-img" height={400} width={300} src="./images/catstare.jpg" alt="cat staring" />
                 <div className="text-container">
                     <h1>hi :)</h1>
                     <p>I'm Justin, a student at USC, studying cybersecurity!</p>
@@ -23,7 +23,7 @@ function Home(){
                 <p>≽^-⩊-^≼</p>
             </div>
             <div className="img-container">
-                <img className="home-img" height={300} width={300} src="/IMAGES/yippee.png" alt="yippee" />
+                <img className="home-img" height={300} width={300} src="./images/yippee.png" alt="yippee" />
             </div>
         </React.Fragment>
     )

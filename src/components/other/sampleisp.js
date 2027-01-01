@@ -15,7 +15,7 @@ function SAMPLEISP(){
             </div>
             <div style={{ width: '100%', height: '100vh' }}>
             <iframe
-            src="/sampleisp.pdf"
+            src="./isp.pdf"
             title="SAMPLEISP"
             width="100%"
             height="100%"

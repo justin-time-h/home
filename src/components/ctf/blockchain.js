@@ -8,7 +8,7 @@ function BLOCKCHAIN(){
                 <h1>Coming Soon!</h1>
             </div>
             <div className="img-container">
-                <img className="home-img" height={300} width={300} src="/IMAGES/catconstruction.jpg" alt="construction" />
+                <img className="home-img" height={300} width={300} src="./images/catconstruction.jpg" alt="construction" />
             </div>
         </React.Fragment>
     )

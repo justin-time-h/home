@@ -35,38 +35,38 @@ function G74M(){
                 <h2 className='cve-h2'>Proof of Concept</h2>
                 <p>Searched the url in a new incognito Firefox window: </p>
                 <div className="cve-img-cont">
-                    <img src='/images/wavelogpoc/wvl1.png' alt='wvl1'/>
+                    <img src='./images/wavelogpoc/wvl1.png' alt='wvl1'/>
                 </div>
                 <p>Ran command <i>docker exec wavelog-test-db mariadb -uwavelog -pChangeMePlease123! wavelog -e 
                     "SELECT COUNT(*) FROM dxcc_entities;</i> before logging in Wavelog; Receive response (403 rows)</p>
                 <div className="cve-img-cont">
-                    <img height={50} width={1200} src='/images/wavelogpoc/wvl2.png' alt='wvl2'/>
+                    <img height={50} width={1200} src='./images/wavelogpoc/wvl2.png' alt='wvl2'/>
                 </div>
                 <p>Check Wavelog's internal cron/scheduling table in local setup to see if there's a last_run 
                     timestamp specifically tracking when the dxcc update job last executed; Receive response (2026-07-20 01:09:02)</p>
                 <div className="cve-img-cont">
-                    <img height={70} width={1200} src='/images/wavelogpoc/wvl3.png' alt='wvl3'/>
+                    <img height={70} width={1200} src='./images/wavelogpoc/wvl3.png' alt='wvl3'/>
                 </div>
                 <p>Running curl against the website without login credentials; Receive response (HTTP OK) </p>
                 <div className="cve-img-cont">
-                    <img height={400} width={1200} src='/images/wavelogpoc/wvl4.png' alt='wvl4'/>
+                    <img height={400} width={1200} src='./images/wavelogpoc/wvl4.png' alt='wvl4'/>
                 </div>
                 <p>Now looking at Update.php, we see that it requires authorization(99). This is standard and works.</p>
                 <div className="cve-img-cont">
-                    <img height={170} width={1200} src='/images/wavelogpoc/wvl5.png' alt='wvl5'/>
+                    <img height={170} width={1200} src='./images/wavelogpoc/wvl5.png' alt='wvl5'/>
                 </div>
                 <p>However if seen in the dxcc function, it’s missing or isn’t calling that authorization code. 
                     Hence, giving access to that function. </p>
                 <div className="cve-img-cont">
-                    <img height={300} width={800} src='/images/wavelogpoc/wvl6.png' alt='wvl6'/>
+                    <img height={300} width={800} src='./images/wavelogpoc/wvl6.png' alt='wvl6'/>
                 </div>
                 <p>This isn’t just limited to this one function, we can also do it to:
                     http://localhost:8086/index.php/update/update_dok</p>
                 <div className="cve-img-cont">
-                    <img height={300} width={900} src='/images/wavelogpoc/wvl7.png' alt='wvl7'/>
+                    <img height={300} width={900} src='./images/wavelogpoc/wvl7.png' alt='wvl7'/>
                 </div>
                 <div className="cve-img-cont">
-                    <img src='/images/wavelogpoc/wvl8.png' alt='wvl8'/>
+                    <img src='./images/wavelogpoc/wvl8.png' alt='wvl8'/>
                 </div>
                  <h2 className='cve-h2'>Remediation</h2>
                 <p className='cve-body-p'>Similarly to how different functions throughout the code has an 
