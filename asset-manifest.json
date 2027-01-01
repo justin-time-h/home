@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/justintime.github.io/static/css/main.fe968d64.css",
-    "main.js": "/justintime.github.io/static/js/main.765c4069.js",
-    "static/js/453.9b4d4e30.chunk.js": "/justintime.github.io/static/js/453.9b4d4e30.chunk.js",
-    "index.html": "/justintime.github.io/index.html",
-    "main.fe968d64.css.map": "/justintime.github.io/static/css/main.fe968d64.css.map",
-    "main.765c4069.js.map": "/justintime.github.io/static/js/main.765c4069.js.map",
-    "453.9b4d4e30.chunk.js.map": "/justintime.github.io/static/js/453.9b4d4e30.chunk.js.map"
+    "main.css": "/static/css/main.fe968d64.css",
+    "main.js": "/static/js/main.6f190280.js",
+    "static/js/453.9b4d4e30.chunk.js": "/static/js/453.9b4d4e30.chunk.js",
+    "index.html": "/index.html",
+    "main.fe968d64.css.map": "/static/css/main.fe968d64.css.map",
+    "main.6f190280.js.map": "/static/js/main.6f190280.js.map",
+    "453.9b4d4e30.chunk.js.map": "/static/js/453.9b4d4e30.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.fe968d64.css",
-    "static/js/main.765c4069.js"
+    "static/js/main.6f190280.js"
   ]
 }
