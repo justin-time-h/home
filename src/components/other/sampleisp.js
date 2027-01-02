@@ -15,7 +15,7 @@ function SAMPLEISP(){
             </div>
             <div style={{ width: '100%', height: '100vh' }}>
             <iframe
-            src="./isp.pdf"
+            src={`${process.env.PUBLIC_URL}/isp.pdf`}
             title="SAMPLEISP"
             width="100%"
             height="100%"

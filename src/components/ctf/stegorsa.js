@@ -23,37 +23,37 @@ function STEGO(){
                     tool called Aperi solve, which will perform analysis on the image file and allow us to see hidden metadata information
                 </p>
                 <div className="cve-img-cont">
-                    <img height={600} width={1200} src='./images/stegorsa/rsa1.png' alt='rsa1'/>
+                    <img height={600} width={1200} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa1.png`} alt='rsa1'/>
                 </div>
                 <p className='cve-body-p'>3. When Aperi analyzes a file, it runs steganography tests, but it also reveals an interesting comment within the image
 
                 </p>
                 <div className="cve-img-cont">
-                    <img height={600} width={1200} src='./images/stegorsa/rsa2.png' alt='rsa2'/>
-                    <img height={600} width={1200} src='./images/stegorsa/rsa3.png' alt='rsa3'/>
+                    <img height={600} width={1200} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa2.png`} alt='rsa2'/>
+                    <img height={600} width={1200} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa3.png`} alt='rsa3'/>
                 </div>
                 <p className='cve-body-p'>4. Copy the comment, navigate to CyberChef, and use the Magic Tool to decode the hidden message in the comment
                 </p>
                 <div className="cve-img-cont">
-                    <img height={600} width={1200} src='./images/stegorsa/rsa4.png' alt='rsa4'/>
+                    <img height={600} width={1200} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa4.png`} alt='rsa4'/>
                 </div>
                 <p className='cve-body-p'>5. After decryption, CyberChef reveals that the comment was the private key needed to read the contents of the 
                     flag.enc file
                 </p>
                 <div className="cve-img-cont">
-                    <img height={600} width={1200} src='./images/stegorsa/rsa5.png' alt='rsa5'/>
+                    <img height={600} width={1200} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa5.png`} alt='rsa5'/>
                 </div>
                 <p className='cve-body-p'>6. In order to decrypt flag.enc, we use a command line tool called OpenSSL, which provides various cryptographic functions. 
                     As part of the set-up to be able to use OpenSSL, create a .pem file that will store the private key that was found. A .pem file is a specific
                     type of format that stores and can send cryptographic hash keys
                 </p>
                 <div className="cve-img-cont">
-                    <img height={300} width={1000} src='./images/stegorsa/rsa6.png' alt='rsa6'/>
+                    <img height={300} width={1000} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa6.png`} alt='rsa6'/>
                 </div>
                 <p className='cve-body-p'>7. Copy the entirety of the private key into the file and save
                 </p>
                 <div className="cve-img-cont">
-                    <img height={600} width={1200} src='./images/stegorsa/rsa7.png' alt='rsa7'/>
+                    <img height={600} width={1200} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa7.png`} alt='rsa7'/>
                 </div>
                 <p className='cve-body-p'>8. Run the OpenSSL command with the following flags: 
                 </p>
@@ -64,12 +64,12 @@ function STEGO(){
                     -inkey , -in , -out -{'>'} specify the private key (which is .pem file created earlier), which file to decrypt, where to output the contents
                 </p>
                 <div className="cve-img-cont">
-                    <img height={100} width={1200} src='./images/stegorsa/rsa8.png' alt='rsa8'/>
+                    <img height={100} width={1200} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa8.png`} alt='rsa8'/>
                 </div>
                 <p className='cve-body-p'>9. Output the decrypted content to reveal the flag for the challenge
                 </p>
                 <div className="cve-img-cont">
-                    <img height={300} width={1200} src='./images/stegorsa/rsa9.png' alt='rsa9'/>
+                    <img height={300} width={1200} src={`${process.env.PUBLIC_URL}/images/stegorsa/rsa9.png`} alt='rsa9'/>
                 </div>
             </div>
         </React.Fragment>

@@ -18,23 +18,23 @@ function TRUSTBUTVERIFY(){
                 <p className='cve-body-p'>1. Begin and connect to the instance where the challenge will begin with a background on the scenario 
                 </p>
                 <div className="cve-img-cont">
-                    <img height={400} width={1200} src='./images/trustbutverify/trust1.png' alt='trust1'/>
+                    <img height={400} width={1200} src={`${process.env.PUBLIC_URL}/images/trustbutverify/trust1.png`} alt='trust1'/>
                 </div>
                 <p className='cve-body-p'>2. Proceed with the challenge, which is set up as a choose-your-own adventure style walkthrough
                 </p>
                 <div className="cve-img-cont">
-                    <img height={400} width={1200} src='./images/trustbutverify/trust2.png' alt='trust2'/>
+                    <img height={400} width={1200} src={`${process.env.PUBLIC_URL}/images/trustbutverify/trust2.png`} alt='trust2'/>
                 </div>
                 <div className="cve-img-cont">
-                    <img height={400} width={1200} src='./images/trustbutverify/trust3.png' alt='trust3'/>
+                    <img height={400} width={1200} src={`${process.env.PUBLIC_URL}/images/trustbutverify/trust3.png`} alt='trust3'/>
                 </div>
                 <div className="cve-img-cont">
-                    <img height={400} width={1200} src='./images/trustbutverify/trust4.png' alt='trust4'/>
+                    <img height={400} width={1200} src={`${process.env.PUBLIC_URL}/images/trustbutverify/trust4.png`} alt='trust4'/>
                 </div>
                 <p className='cve-body-p'>3. At the end of all the scenarios, the flag is available
                 </p>
                 <div className="cve-img-cont">
-                    <img height={100} width={1200} src='./images/trustbutverify/trust5.png' alt='trust5'/>
+                    <img height={100} width={1200} src={`${process.env.PUBLIC_URL}/images/trustbutverify/trust5.png`} alt='trust5'/>
                 </div>
             </div>
         </React.Fragment>

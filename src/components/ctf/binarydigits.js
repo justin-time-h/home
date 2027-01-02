@@ -18,18 +18,18 @@ function BINDIGITS(){
                 <p className='cve-body-p'>1. Download and open the challenge file, which reveals tons of binary digits
                 </p>
                 <div className="cve-img-cont">
-                    <img height={600} width={1200} src='./images/binarydigits/bin1.png' alt='bin1'/>
+                    <img height={600} width={1200} src={`${process.env.PUBLIC_URL}/images/binarydigits/bin1.png`} alt='bin1'/>
                 </div>
                 <p className='cve-body-p'>2. Copy the text, navigate to CyberChef, and use the Magic Tool to decode the hidden message
                 </p>
                 <div className="cve-img-cont">
-                    <img height={800} width={1200} src='./images/binarydigits/bin2.png' alt='bin2'/>
+                    <img height={800} width={1200} src={`${process.env.PUBLIC_URL}/images/binarydigits/bin2.png`} alt='bin2'/>
                 </div>
                 <p className='cve-body-p'>3. After decryption, CyberChef reveals the hidden flag for the challenge within the binary
                 </p>
                 <div className="cve-img-cont">
-                    <img height={800} width={1200} src='./images/binarydigits/bin3.png' alt='bin3'/>
-                    <img height={150} width={500} src='./images/binarydigits/bin4.png' alt='bin4'/>
+                    <img height={800} width={1200} src={`${process.env.PUBLIC_URL}/images/binarydigits/bin3.png`} alt='bin3'/>
+                    <img height={150} width={500} src={`${process.env.PUBLIC_URL}/images/binarydigits/bin4.png`} alt='bin4'/>
                 </div>
             </div>
         </React.Fragment>
